@@ -1,11 +1,8 @@
 # before-you-build
 
 Small, public, MIT-licensed CLI: checks how crowded a project idea already
-is on GitHub before building it. Part of Jagan's OSS-shipping practice —
-see `../OSS-IDEAS.md`. Born directly from two other ideas in that same
-practice ("HN MCP server", "GitHub-trending MCP server") both turning out
-to already be crowded — this exists so that check happens before the
-build, not after.
+is on GitHub before building it — so that check happens before the build,
+not after.
 
 ## Architecture
 

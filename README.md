@@ -4,7 +4,7 @@ Check how crowded a project idea already is on GitHub, before you spend a weeken
 
 ## Why this exists
 
-Built directly from real experience: two ideas planned for the same shipping session — "a Hacker News MCP server" and "a GitHub-trending MCP server" — both turned out to already have several existing implementations, found only by actually searching first. This turns that search into a five-second habit instead of an afterthought.
+It's easy to spend a weekend building something that already has several existing implementations — often only discoverable by actually searching first. This turns that search into a five-second habit instead of an afterthought.
 
 ## Install
 
